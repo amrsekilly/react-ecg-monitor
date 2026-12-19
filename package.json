@@ -11,7 +11,7 @@
     "react-d3": "^0.4.0",
     "react-d3-components": "^0.8.0",
     "react-dom": "^16.2.0",
-    "react-scripts": "1.1.0",
+    "react-scripts": "5.0.1",
     "reactstrap": "^5.0.0-beta"
   },
   "scripts": {
